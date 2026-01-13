@@ -29,15 +29,11 @@
 
 > 💡 *Curated projects that demonstrate my core skills in backend development and process automation.*
 
-1.  **[Helpdesk Ticket Automation](https://github.com/osmannkasadha/helpdesk-automation)**  
-    A Spring Boot application with integrated Camunda BPMN workflows to automate ticket routing and escalation.  
-    `Java` `Spring Boot` `Camunda` `MySQL` `REST API`
-
-2.  **[Simple Banking System](https://github.com/osmannkasadha/SimpleBankingSystem)**  
+1.  **[Simple Banking System](https://github.com/osmannkasadha/SimpleBankingSystem)**  
     A console-based Java application demonstrating core OOP principles and database interaction.  
     `Java` `OOP` `MariaDB`
 
-3.  **[Quiz Web Application](https://github.com/osmannkasadha/quiz-app)**  
+2.  **[Quiz Web Application](https://github.com/osmannkasadha/quiz-app)**  
     A full-stack web application with a Flask backend and JavaScript frontend.  
     `Python` `Flask` `JavaScript` `HTML/CSS`
 
@@ -49,7 +45,7 @@ I'm always open to discussing new opportunities, interesting projects, or just t
 
 - **📧 Email:** osmannkasadha@gmail.com
 - **💼 LinkedIn:** [Osman Kasadha](https://www.linkedin.com/in/osman-kasadha-14b454215/)
-- **🌐 Location:** Sendenhorst, Germany
+- **🌐 Location:** Bonn, Germany
 
 ---
 
