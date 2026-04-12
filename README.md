@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Osman 👋</h1>
-<h3 align="center">A passionate Java Backend Developer from Germany, focused on building automated workflows.</h3>
+<h3 align="center">A passionate Java Backend Developer based in Bonn,Germany, focused on building automated workflows.</h3>
 
 ---
 
