@@ -57,10 +57,10 @@ I'm always open to discussing new opportunities, interesting projects, or just t
 
 ### 🎯 Currently Learning
 
-Strengthening Python and Java fundamentals.
+>Strengthening Python and Java fundamentals.
 
-Improving SQL and data analysis skills.
+>Improving SQL and data analysis skills.
 
-Building practical software and process automation projects.
+>Building practical software and process automation projects.
 
-Developing my understanding of business information systems.
+>Developing my understanding of business information systems.
