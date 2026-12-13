@@ -55,9 +55,12 @@ I'm always open to discussing new opportunities, interesting projects, or just t
 
 ---
 
-### ⚡ A Little More About Me
+### 🎯 Currently Learning
 
-- 🚴‍♂️ **Hobbies:** I enjoy riding bicycles, playing basketball, and traveling.
-- 👟 **Sneakerhead** – always on the lookout for fresh kicks.
-- ☕ **Coffee lover** – nothing beats a good cup of coffee while debugging.
-- 💡 **Mindset:** *"The best way to predict the future is to create it!"* – I am always eager to learn, explore, and innovate.
+Strengthening Python and Java fundamentals.
+
+Improving SQL and data analysis skills.
+
+Building practical software and process automation projects.
+
+Developing my understanding of business information systems.
