@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Osman 👋</h1>
-<h3 align="center">Aspiring IT Professional | Java | Python | SQL | Linux | Process Automation
+<h3 align="center">Aspiring IT Professional | Java | Python | SQL | Linux | Process Automation</h3>    
     
 I'm based in Bonn, Germany, and transitioning into the IT industry through practical projects and continued learning.
 My interests include software development, databases, IT infrastructure and digital process improvement..</h3>
@@ -42,6 +42,7 @@ My interests include software development, databases, IT infrastructure and digi
 
 ---
 🌱 My Goal
+
 To build practical IT skills and contribute to meaningful digital solutions, particularly in software development, data and business processes.
 
 ### 📫 Let's Connect
