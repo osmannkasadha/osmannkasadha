@@ -1,66 +1,105 @@
-<h1 align="center">Hi there, I'm Osman 👋</h1>
-<h3 align="center">Aspiring IT Professional | Java | Python | SQL | Linux | Process Automation</h3>    
-    
-I'm based in Bonn, Germany, and transitioning into the IT industry through practical projects and continued learning.
-My interests include software development, databases, IT infrastructure and digital process improvement..</h3>
+# Hi there, I'm Osman 👋
+
+### Aspiring IT Professional | Java | Python | SQL | Linux | Process Automation
+
+I'm based in Bonn, Germany, and building my IT career through practical projects, continuous learning and hands-on experience.
+
+My interests include software development, databases, data analysis, IT infrastructure and digital process improvement.
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-**Primary Languages & Frameworks:**  
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Camunda](https://img.shields.io/badge/Camunda-%23007E8A.svg?style=for-the-badge&logo=camunda&logoColor=white)
+### 💻 Programming Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Databases & Data Tools:**  
+### 🗄️ Databases
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Pentaho](https://img.shields.io/badge/Pentaho-%2300758F.svg?style=for-the-badge&logo=pentaho&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**Tools & Platforms:**  
+### ⚙️ Tools & Platforms
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) *(Learning!)*
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+
+### 📊 Data & Process Automation
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Camunda](https://img.shields.io/badge/Camunda-007E8A?style=for-the-badge&logo=camunda&logoColor=white)
+![Pentaho](https://img.shields.io/badge/Pentaho-005B9A?style=for-the-badge&logo=pentaho&logoColor=white)
 
 ---
 
-### 📌 Highlighted Projects
+## 🚀 Featured Projects
 
-> 💡 *Curated projects that demonstrate my core skills in backend development and process automation.*
+### 1. Simple Banking System
 
-1.  **[Simple Banking System](https://github.com/osmannkasadha/SimpleBankingSystem)**  
-    A console-based Java application demonstrating core OOP principles and database interaction.  
-    `Java` `OOP` `MariaDB`
+[![Simple Banking System](https://img.shields.io/badge/Java-Banking_System-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/osmannkasadha/SimpleBankingSystem)
 
-2.  **[Quiz Web Application](https://github.com/osmannkasadha/quiz-app)**  
-    A full-stack web application with a Flask backend and JavaScript frontend.  
-    `Python` `Flask` `JavaScript` `HTML/CSS`
+A Java-based banking application demonstrating object-oriented programming and database connectivity.
+
+**Technologies:** Java · JDBC · MariaDB · SQL
+
+[View Repository](https://github.com/osmannkasadha/SimpleBankingSystem)
+
+### 2. Quiz Application
+
+[![Quiz App](https://img.shields.io/badge/Python-Quiz_Application-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/osmannkasadha/quiz-app)
+
+A quiz application built to practise Python programming, application logic and interactive features.
+
+**Technologies:** Python · Flask · JavaScript · HTML · CSS
+
+[View Repository](https://github.com/osmannkasadha/quiz-app)
+
+### 3. School Management System
+
+[![School Management](https://img.shields.io/badge/Java-School_Management-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/osmannkasadha/school-project)
+
+A project focused on managing school-related information and understanding how software can support structured business processes.
+
+**Technologies:** Java · SQL
+
+[View Repository](https://github.com/osmannkasadha/school-project)
 
 ---
-🌱 My Goal
 
-To build practical IT skills and contribute to meaningful digital solutions, particularly in software development, data and business processes.
+## 🌱 Currently Learning
 
-### 📫 Let's Connect
-
-I'm always open to discussing new opportunities, interesting projects, or just talking tech.
-
-- **📧 Email:** osmannkasadha@gmail.com
-- **💼 LinkedIn:** [Osman Kasadha](https://www.linkedin.com/in/osman-kasadha-14b454215/)
-- **🌐 Location:** Bonn, Germany
+- Strengthening my Java and Python programming fundamentals.
+- Improving SQL and database management skills.
+- Developing practical data analysis skills.
+- Exploring business process automation and digital transformation.
+- Building practical projects to strengthen my technical portfolio.
 
 ---
 
-### 🎯 Currently Learning
+## 🎯 Career Interests
 
->Strengthening Python and Java fundamentals.
+- Software Development
+- Data & Process Analysis
+- IT Infrastructure
+- Business Process Automation
+- Healthcare IT & HealthTech
 
->Improving SQL and data analysis skills.
+I'm particularly interested in how technology can improve business operations and healthcare processes.
 
->Building practical software and process automation projects.
+---
 
->Developing my understanding of business information systems.
+## 📫 Connect With Me
+
+- **GitHub:** [@osmannkasadha](https://github.com/osmannkasadha)
+- **Location:** Bonn, Germany
+
+---
+
+⭐ *Always learning, building and improving.*
